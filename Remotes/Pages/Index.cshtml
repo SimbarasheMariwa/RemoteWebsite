@@ -1,0 +1,72 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Remote repairs, replacements and programming";
+}
+
+<section class="home-hero" aria-labelledby="hero-title">
+<div class="hero section-shell">
+    <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Remote help, made simple</p>
+        <h1 id="hero-title">The right remote.<br /><span>Right when you need it.</span></h1>
+        <p class="hero-description">We repair, replace and program remotes for TVs, sound systems, air conditioners, cars and more. Send us a photo and we’ll help find the right solution.</p>
+        <div class="hero-actions">
+            <a class="button button-primary hero-whatsapp" href="https://wa.me/27752255840" target="_blank" rel="noopener noreferrer"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.48 15.02L2 22l5.15-1.52A9.93 9.93 0 1 0 12.04 2Zm0 18.18a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.06.9.92-2.98-.2-.31a8.22 8.22 0 1 1 6.82 3.71Zm4.51-6.16c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.57.13-.17.25-.65.81-.8.98-.15.17-.3.19-.55.06-.25-.13-1.05-.39-2-.1-.74-.67-1.24-1.5-1.39-1.75-.15-.25-.02-.39.11-.52.11-.11.25-.3.38-.45.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.45-.06-.13-.57-1.38-.78-1.89-.2-.5-.41-.43-.57-.44h-.49c-.17 0-.45.06-.68.32-.23.25-.89.87-.89 2.12s.91 2.46 1.04 2.63c.13.17 1.79 2.73 4.33 3.83.61.26 1.08.42 1.45.54.61.19 1.17.16 1.61.1.49-.07 1.48-.61 1.69-1.2.21-.59.21-1.1.15-1.2-.06-.1-.23-.16-.49-.29Z"/></svg><span>Chat with us on WhatsApp</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" asp-page="/Services">Explore our services <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="trust-row"><span class="trust-point"><span class="trust-symbol trust-shield" aria-hidden="true">✓</span><span><strong>Trusted &amp; reliable</strong><small>Since 1998</small></span></span><span class="trust-point"><span class="trust-symbol trust-bolt" aria-hidden="true">ϟ</span><span><strong>Fast support</strong><small>Local and nationwide</small></span></span><span class="trust-point"><span class="trust-symbol trust-spark" aria-hidden="true">✦</span><span><strong>Expert solutions</strong><small>For all your remotes</small></span></span></div>
+    </div>
+            <div class="hero-visual" aria-label="Remote Master remote control service">
+                <div class="hero-wave hero-wave-back"></div>
+                <div class="hero-wave hero-wave-front"></div>
+                <div class="hero-image image-surface"><img src="/images/hero-remote.svg" alt="Illustration of a modern remote control for home entertainment" /></div>
+                <div class="hero-wifi" aria-hidden="true"><svg viewBox="0 0 100 70"><path d="M8 22C31 1 69 1 92 22M23 39c15-14 39-14 54 0M38 56c7-7 17-7 24 0"/><circle cx="50" cy="65" r="4"/></svg></div>
+                <div class="floating-note"><span class="note-icon" aria-hidden="true">✓</span><span><strong>Found a solution?</strong><small>We’ll help you fix it fast.</small></span></div>
+            </div>
+    </div>
+    </section>
+
+    <section class="services-preview" aria-labelledby="services-title">
+        <div class="section-shell">
+            <div class="section-heading">
+                <div><p class="eyebrow"><span class="heading-rule"></span> How we can help <span class="heading-rule"></span></p><h2 id="services-title">One place for all things remote.</h2></div>
+                <a class="text-link" asp-page="/Services">See all services <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="service-grid service-grid-featured">
+                <a class="service-card featured-service" asp-page="/Services"><span class="service-icon icon-repair" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="6" y="8" width="36" height="25" rx="3"/><path d="M24 33v7m-9 0h18"/><path d="M11 13h26v15H11z" fill="currentColor" opacity=".15"/></svg></span><h3>TV Remotes</h3><p>Bring your remote back to life.</p><span class="learn-link">Learn more <span aria-hidden="true">→</span></span><span class="service-art art-tv" aria-hidden="true"><svg viewBox="0 0 140 120"><rect x="12" y="13" width="116" height="72" rx="5" fill="#142a48"/><rect x="18" y="19" width="104" height="60" rx="2" fill="#1387dc"/><path d="M18 61 48 40l23 18 18-21 33 25v17H18z" fill="#91d4f5"/><path d="M18 69 52 51l24 17 20-13 26 13v11H18z" fill="#e6f7ff"/><path d="M60 86v12m-18 0h36" stroke="#233b58" stroke-width="5" stroke-linecap="round"/></svg></span></a>
+                <a class="service-card featured-service" asp-page="/Services"><span class="service-icon icon-find" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="12" width="38" height="18" rx="5"/><path d="M12 19h24M16 25h16m-8 5v8m-8 0h16"/></svg></span><h3>AC Remotes</h3><p>Stay cool all year round.</p><span class="learn-link">Learn more <span aria-hidden="true">→</span></span><span class="service-art art-ac" aria-hidden="true"><svg viewBox="0 0 140 120"><path d="M15 31q0-7 8-7h94q8 0 8 7v32q0 7-8 7H23q-8 0-8-7V31Z" fill="#fff" stroke="#d5e0ec" stroke-width="4"/><path d="M21 36h98m-89 16h79" stroke="#dce7f1" stroke-width="3"/><path d="M44 74c0 11-8 13-8 23m35-23c0 11-8 13-8 23m34-23c0 11-8 13-8 23" stroke="#68c9f4" stroke-width="4" stroke-linecap="round"/></svg></span></a>
+                <a class="service-card featured-service" asp-page="/Services"><span class="service-icon icon-program" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 36V21l17-10 17 10v15H7Z"/><circle cx="17" cy="27" r="4"/><circle cx="31" cy="27" r="4"/><path d="M17 31v5m14-5v5"/></svg></span><h3>Sound Systems</h3><p>Control your sound with ease.</p><span class="learn-link">Learn more <span aria-hidden="true">→</span></span><span class="service-art art-audio" aria-hidden="true"><svg viewBox="0 0 140 120"><rect x="18" y="22" width="40" height="78" rx="5" fill="#1c2d42"/><rect x="66" y="12" width="56" height="88" rx="5" fill="#273b53"/><circle cx="38" cy="47" r="10" fill="#9db5ce"/><circle cx="38" cy="78" r="14" fill="#738da8"/><circle cx="94" cy="36" r="13" fill="#aac0d5"/><circle cx="94" cy="72" r="19" fill="#718aa5"/><circle cx="94" cy="72" r="8" fill="#253951"/></svg></span></a>
+                <a class="service-card featured-service" asp-page="/Services"><span class="service-icon icon-car" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m8 28 4-11q2-5 7-5h11q5 0 8 5l4 11v9h-5v-5H13v5H8v-9Z"/><path d="M13 24h23M16 18h16"/><circle cx="16" cy="28" r="2"/><circle cx="32" cy="28" r="2"/></svg></span><h3>Car Remotes</h3><p>Get back on the road.</p><span class="learn-link">Learn more <span aria-hidden="true">→</span></span><span class="service-art art-car" aria-hidden="true"><svg viewBox="0 0 140 120"><path d="M37 67 48 30q3-10 13-10h18q9 0 12 10l12 37v20q0 8-8 8H45q-8 0-8-8V67Z" fill="#253953"/><path d="m49 58 7-25q2-5 7-5h14q5 0 7 5l8 25H49Z" fill="#a9dffa"/><path d="M44 66h48v16H44z" fill="#12243a"/><circle cx="52" cy="72" r="4" fill="#f2a928"/><circle cx="84" cy="72" r="4" fill="#f2a928"/></svg></span></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-ribbon" aria-label="Remote Master service benefits"><div class="section-shell ribbon-inner"><div><span class="ribbon-icon" aria-hidden="true">✓</span><strong>Quality service</strong></div><div><span class="ribbon-icon" aria-hidden="true">◉</span><strong>Friendly support</strong></div><div><span class="ribbon-icon" aria-hidden="true">◷</span><strong>Fast turnaround</strong></div><div><span class="ribbon-icon" aria-hidden="true">★</span><strong>Customer satisfaction</strong></div><a href="https://wa.me/27752255840" target="_blank" rel="noopener noreferrer" class="ribbon-chat"><span aria-hidden="true">◉</span> Need help? Chat with us now! <span aria-hidden="true">→</span></a></div></section>
+
+<section class="work-strip section-shell" aria-labelledby="work-strip-title">
+    <div class="work-strip-heading"><p class="eyebrow">A few of the things we work on</p><h2 id="work-strip-title">One remote at a time.</h2><p>From everyday TV controls to specialist SolarCell repairs.</p></div>
+    <div class="work-strip-details">
+        <div class="work-showcase" aria-label="Devices and brands we support">
+            <div class="showcase-heading"><span>We work on</span><small>TV · AUDIO · HOME &amp; AUTO</small></div>
+            <div class="supported-devices">
+                <div class="supported-device"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="6" width="30" height="22" rx="2"/><path d="M20 28v6m-8 0h16"/></svg><span>TV</span></div>
+                <div class="supported-device"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v32M7 11l26 18M7 29l26-18M14 6l6 5 6-5M14 34l6-5 6 5M5 16l2-5 7-1M26 30l7-1 2-5M5 24l2 5 7 1M26 10l7 1 2 5"/></svg><span>Aircon</span></div>
+                <div class="supported-device"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="10" y="4" width="20" height="32" rx="3"/><circle cx="20" cy="13" r="3"/><circle cx="20" cy="26" r="5"/></svg><span>Audio</span></div>
+                <div class="supported-device"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="11" width="32" height="18" rx="4"/><circle cx="13" cy="20" r="4"/><circle cx="27" cy="20" r="4"/></svg><span>Hi-Fi<br />Amplifier</span></div>
+                <div class="supported-device"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="14" width="32" height="12" rx="4"/><circle cx="11" cy="20" r="1"/><circle cx="16" cy="20" r="1"/><circle cx="21" cy="20" r="1"/></svg><span>Soundbar</span></div>
+            </div>
+            <div class="supported-brands" aria-label="Supported brands">
+                <span class="brand-samsung">SAMSUNG</span><span class="brand-denon">DENON</span><span class="brand-nad">NAD</span><span class="brand-omega">Omega</span>
+                <span class="brand-condere">Condere</span><span class="brand-jbl">JBL</span><span class="brand-openview"><span aria-hidden="true">◉</span> OpenView</span><span class="brand-dstv">DStv</span>
+            </div>
+        </div>
+        <p class="work-strip-location"><span aria-hidden="true">⌖</span> Based in Eersterivier, Cape Town <span class="location-divider" aria-hidden="true">·</span> Nationwide service available</p>
+    </div>
+</section>
+
+<section class="feature-band section-shell">
+    <div class="feature-copy"><p class="eyebrow eyebrow-light">A little more peace of mind</p><h2>Small fix. Big difference.</h2><p>All remotes come with a 3-month warranty. Can’t visit us? Ask about nationwide courier delivery with PAXI.</p><a class="button button-light" asp-page="/OurWork">See how we work <span aria-hidden="true">→</span></a></div>
+    <div class="feature-art"><div class="feature-orbit orbit-one"></div><div class="feature-orbit orbit-two"></div><span class="feature-check" aria-hidden="true">✓</span><span class="feature-label">3 MONTHS<br /><strong>WARRANTY</strong></span></div>
+</section>
+
+<section class="closing-cta section-shell"><div><p class="eyebrow">Let’s get you connected</p><h2>Have a remote question?</h2><p>Send a clear photo of your remote and tell us what it’s for. We’ll take it from there.</p></div><a class="button button-primary" href="https://wa.me/27752255840" target="_blank" rel="noopener noreferrer">Message Remote Master <span aria-hidden="true">↗</span></a></section>

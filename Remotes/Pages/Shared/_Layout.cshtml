@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f9fc" />
+    <meta name="description" content="Remote Master repairs, replaces and programs remotes for TVs, audio, air conditioners and cars. Based in Eersterivier, Cape Town, serving South Africa." />
+    <title>@ViewData["Title"] | Remote Master</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav" aria-label="Main navigation">
+            <div class="nav-inner">
+                <div class="brand-group">
+                    <a class="brand" asp-area="" asp-page="/Index" aria-label="Remote Master home">
+                        <img class="brand-logo" src="/images/remote-master-logo.png" alt="Remote Master" />
+                    </a>
+                    <div class="delivery-badge" aria-label="Nationwide repairs via PAXI">
+                        <svg class="delivery-van" viewBox="0 0 100 58" aria-hidden="true"><path class="van-body" d="M5 10a4 4 0 0 1 4-4h48a4 4 0 0 1 4 4v33H5z"/><path class="van-cab" d="M61 19h17l15 15v9H61z"/><path class="van-window" d="M67 23h9l10 10H67z"/><path class="van-stripe" d="M10 37h45v4H10z"/><text class="van-brand" x="13" y="29">PAXI</text><circle class="van-wheel" cx="23" cy="45" r="7"/><circle class="van-hub" cx="23" cy="45" r="2.5"/><circle class="van-wheel" cx="77" cy="45" r="7"/><circle class="van-hub" cx="77" cy="45" r="2.5"/><path class="van-ground" d="M8 55h84"/></svg>
+                        <span class="delivery-copy"><strong>Nationwide repairs</strong><span>via <b>PAXI</b></span></span>
+                    </div>
+                </div>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation menu"><span></span><span></span></button>
+                <div class="nav-menu" id="site-menu">
+                    <a asp-area="" asp-page="/Index">Home</a>
+                    <a asp-area="" asp-page="/Services">Services</a>
+                    <a asp-area="" asp-page="/OurWork">Our work</a>
+                    <a asp-area="" asp-page="/About">About</a>
+                    <a class="nav-contact" asp-area="" asp-page="/Contact">Contact us</a>
+                    <a class="nav-whatsapp" href="https://wa.me/27752255840" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">➤</span> Chat on WhatsApp</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content" role="main">
+        @RenderBody()
+    </main>
+    <footer class="site-footer">
+        <div class="footer-main section-shell">
+            <div class="footer-brand"><a class="brand" asp-area="" asp-page="/Index" aria-label="Remote Master home"><img class="brand-logo" src="/images/footer-remote.svg" alt="White remote control" /></a><p>Friendly remote control repairs, replacements and programming. Local expertise, nationwide support.</p></div>
+            <div class="footer-links"><span class="footer-heading">Explore</span><a asp-page="/Services">Services</a><a asp-page="/OurWork">Our work</a><a asp-page="/About">About Remote Master</a><a asp-page="/Contact">Contact us</a></div>
+            <div class="footer-links"><span class="footer-heading">Get in touch</span><a href="https://wa.me/27752255840" target="_blank" rel="noopener noreferrer">WhatsApp: 075 225 5840</a><a href="mailto:mr.remote@live.co.za">mr.remote@live.co.za</a><span>Eersterivier, Cape Town</span></div>
+        </div>
+        <div class="footer-bottom section-shell"><span>© @DateTime.Now.Year Remote Master. All rights reserved.</span><span>Local care. Nationwide service.</span></div>
+    </footer>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
