@@ -35,6 +35,10 @@ document.querySelectorAll(".nav-menu a").forEach((link) => {
   }
 });
 
+document.querySelectorAll(".copyright-year").forEach((year) => {
+  year.textContent = String(new Date().getFullYear());
+});
+
 document.querySelectorAll("img[data-image-fallback]").forEach((image) => {
   image.addEventListener("error", () => image.remove(), { once: true });
   if (image.complete && image.naturalWidth === 0) {

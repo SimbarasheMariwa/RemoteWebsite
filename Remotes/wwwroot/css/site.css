@@ -44,8 +44,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #65c2ff; outline-offs
 .nav-menu > a[aria-current="page"] { color: #fff; background: var(--blue); border-radius: 11px; box-shadow: 0 5px 12px rgba(8,118,209,.18); }
 .nav-menu .nav-contact { color: #536176; background: transparent; border-radius: 0; }
 .nav-menu .nav-contact:hover { color: var(--blue); background: transparent; }
-.nav-menu .nav-whatsapp { display: inline-flex; align-items: center; gap: 7px; padding: 10px 15px; color: #fff; background: linear-gradient(110deg,#0876ed,#0062cf); border-radius: 22px; font-size: 10px; white-space: nowrap; }
-.nav-menu .nav-whatsapp:hover { color: #fff; background: #075fbd; }
+.nav-menu .nav-whatsapp { display: inline-flex; align-items: center; gap: 7px; padding: 8px 10px; color: #0876d1; background: transparent; border-radius: 6px; font-size: 11px; white-space: nowrap; }
+.nav-menu .nav-whatsapp:hover { color: #075fbd; background: #eef7ff; }
+.nav-menu .nav-whatsapp svg { width: 16px; height: 16px; flex: 0 0 16px; color: #18a879; }
 .nav-contact span { margin-left: 9px; }
 .menu-toggle { display: none; }
 .home-hero { position: relative; overflow: hidden; background: linear-gradient(112deg,#fff 0%,#f7faff 51%,#e7f2ff 100%); }
